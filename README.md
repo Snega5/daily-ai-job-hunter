@@ -64,3 +64,14 @@ Snega R
 
 - Portfolio: https://snega-rajalingam-portfolio.netlify.app
 - GitHub: https://github.com/Snega5
+
+## Project Screenshots
+
+### 1. n8n Automation Workflow
+![Workflow](screenshots/workflow.png)
+
+### 2. Automated Daily Email Report
+![Email Report](screenshots/email-report.png)
+
+### 3. Google Sheets Job History
+![Job History](screenshots/job-history.png)
